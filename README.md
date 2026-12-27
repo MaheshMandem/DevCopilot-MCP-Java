@@ -1,4 +1,4 @@
-# AI Developer Assistant & MCP Tool Server
+# DevCopilot-MCP-Java — AI Developer Assistant & MCP Tool Server
 
 Developer productivity application built with **Java 17, Spring Boot 3, AST-boundary Java/Markdown chunking, Vector Search, Bounded Multi-Step Agent Loops, Model Context Protocol (MCP) JSON-RPC 2.0, and React + TypeScript**.
 
